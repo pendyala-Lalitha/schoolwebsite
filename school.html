@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Greenfield School</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins', sans-serif;scroll-behavior:smooth;}
+    body{line-height:1.6;}
+
+    /* Navbar */
+    nav{background:#2c3e50;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;position:sticky;top:0;z-index:1000;}
+    nav .logo{font-size:1.7rem;font-weight:600;color:#ffcc80;}
+    nav ul{list-style:none;display:flex;gap:1.5rem;}
+    nav ul li a{color:#fff;text-decoration:none;font-weight:bold;transition:0.3s;}
+    nav ul li a:hover{color:#ffcc80;}
+
+    /* Hero */
+    header {
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      height:90vh;
+      text-align:center;
+      color:#fff;
+      background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                 url("img6.jpeg") center/cover no-repeat;
+      animation: fadeIn 2s ease-in-out;
+    }
+    header h1 {font-size:3.2rem;margin-bottom:1rem;color:#ffcc80;animation: slideUp 1.5s ease;}
+    header p {max-width:650px;font-size:1.3rem;animation: fadeIn 3s ease;}
+
+    @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+    @keyframes slideUp{from{transform:translateY(30px);opacity:0;}to{transform:translateY(0);opacity:1;}}
+
+    section{padding:4rem 2rem;}
+    section h2{text-align:center;font-size:2.2rem;margin-bottom:2rem;color:#2c3e50;position:relative;}
+    section h2::after{content:"";width:60px;height:4px;background:#ff9800;display:block;margin:0.5rem auto;border-radius:2px;}
+
+    /* About Us */
+    #about p{max-width:900px;margin:0 auto;text-align:center;font-size:1.1rem;}
+
+    /* Facilities & Academics */
+    #facilities .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;}
+    .card{padding:1rem;background:#fff;border-radius:12px;box-shadow:0 3px 8px rgba(0,0,0,.1);text-align:center;transition:transform 0.3s, box-shadow 0.3s;}
+    .card:hover{transform:translateY(-8px);box-shadow:0 6px 12px rgba(0,0,0,.2);}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:8px;}
+    .card h3{margin:1rem 0;color:#2c3e50;}
+
+    /* Gallery */
+    #gallery .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;}
+    #gallery img{width:100%;height:200px;object-fit:cover;border-radius:8px;transition:transform 0.3s;}
+    #gallery img:hover{transform:scale(1.05);}
+
+    /* Achievements */
+    #achievements{background:#f7f7f7;text-align:center;}
+    #achievements .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;}
+    .stat{padding:1.5rem;background:#fff;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.1);transition:0.3s;}
+    .stat:hover{transform:scale(1.05);}
+    .stat h3{font-size:2rem;color:#ff9800;}
+
+    /* Contact */
+    #contact form{max-width:500px;margin:0 auto;text-align:center;display:flex;flex-direction:column;gap:1rem;}
+    #contact input,#contact textarea{padding:0.8rem;border:1px solid #ccc;border-radius:6px;font-size:1rem;}
+    #contact button{padding:0.8rem;background:#ff9800;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:1.1rem;transition:0.3s;}
+    #contact button:hover{background:#e67e22;}
+
+    /* Footer */
+    footer{background:#2c3e50;color:#fff;text-align:center;padding:1.5rem;margin-top:2rem;}
+
+    /* Back to top */
+    #backToTop{position:fixed;bottom:20px;right:20px;background:#ff9800;color:#fff;border:none;border-radius:50%;padding:0.7rem 1rem;cursor:pointer;display:none;box-shadow:0 2px 6px rgba(0,0,0,.3);}
+    #backToTop:hover{background:#e67e22;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Greenfield School</div>
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#facilities">Facilities</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header>
+    <h1>Welcome to Greenfield School</h1>
+    <p>Empowering students with knowledge, discipline, and creativity for a brighter future.</p>
+  </header>
+
+  <!-- About Us -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Greenfield School is a premier educational institution dedicated to nurturing young minds with holistic learning. 
+      Established in 2005, we focus on academic excellence, co-curricular activities, and character building to shape future leaders.</p>
+  </section>
+
+  <!-- Facilities & Academics -->
+  <section id="facilities">
+    <h2>Our Facilities & Academics</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="schoollibrary.jpeg" alt="Library">
+        <h3>Modern Library</h3>
+        <p>A wide collection of books, digital resources, and peaceful study spaces for students.</p>
+      </div>
+      <div class="card">
+        <img src="labpic.jpeg" alt="Science Lab">
+        <h3>Science Laboratories</h3>
+        <p>State-of-the-art labs for Physics, Chemistry, and Biology to enhance practical learning.</p>
+      </div>
+      <div class="card">
+        <img src="schoolsports.jpeg" alt="Sports">
+        <h3>Sports & Fitness</h3>
+        <p>Cricket, football, basketball, athletics, and indoor games to ensure physical development.</p>
+      </div>
+      <div class="card">
+        <img src="schoolimg.jpg" alt="Smart Classes">
+        <h3>Smart Classrooms</h3>
+        <p>Interactive digital learning for engaging lessons across all grades.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="grid">
+      <img src="schoolimg2.jpeg" alt="Students">
+      <img src="schoolimg3.jpg" alt="Classroom">
+      <img src="img4.jpeg" alt="Sports Day">
+      <img src="img5.jpg" alt="Library">
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Our Achievements</h2>
+    <div class="grid">
+      <div class="stat"><h3 id="students">0</h3><p>Students Enrolled</p></div>
+      <div class="stat"><h3 id="teachers">0</h3><p>Qualified Teachers</p></div>
+      <div class="stat"><h3 id="awards">0</h3><p>National Awards</p></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Greenfield School – Learning Today, Leading Tomorrow.</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop">↑</button>
+
+  <script>
+    // Stats animation
+    function animateCounter(id, target){
+      let count=0;
+      const speed=20;
+      const interval=setInterval(()=>{
+        if(count<target){count++;document.getElementById(id).textContent=count;}
+        else{clearInterval(interval);}
+      },speed);
+    }
+    window.onload=()=>{
+      animateCounter("students",1200);
+      animateCounter("teachers",75);
+      animateCounter("awards",30);
+    }
+
+    // Back to Top button
+    const btn=document.getElementById("backToTop");
+    window.onscroll=()=>{if(document.documentElement.scrollTop>200){btn.style.display="block";}else{btn.style.display="none";}}
+    btn.onclick=()=>{window.scrollTo({top:0,behavior:"smooth"});}
+  </script>
+</body>
+</html>
